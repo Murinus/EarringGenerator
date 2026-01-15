@@ -1,0 +1,7 @@
+customtkinter
+trimesh[easy]
+svgelements
+shapely
+numpy
+pyinstaller
+pyglet<2
